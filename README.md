@@ -1,0 +1,1 @@
+Este es un repositorio creado para guardar los flujos de trabajo de un proyecto de lectura de un Data Lake genómico para el procesamiento con un enfoque de Big Data y de Machine Learning para entender generalidades biológicas de los datos masivos.
